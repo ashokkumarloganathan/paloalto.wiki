@@ -1,4 +1,12 @@
- # Accessing Paloalto Firewalls
+# Firewall Models Overview
+
+Hardware:- 
+
+![image](https://github.com/user-attachments/assets/6bb37971-8113-4aeb-9eee-b28e9304f8cd)
+ 
+Software:- Supports KVM, VMWare esxi, All Major Cloud Platforms and Containers.
+
+# Accessing Paloalto Firewalls
 
 Management Access through 
 
@@ -22,7 +30,14 @@ set deviceconfig system type static
 set deviceconfig system ip-address 192.168.1.1 netmask 255.255.255.0
 commit 
 
+## Other Initial configuration
+
+* Hostname
+* Admin services on a port
+* Allowed networks
+* DNS and NTP Servers
+* Service Routes - management traffic out to a service port,
 
 
-![image](https://github.com/user-attachments/assets/05cff99a-1acb-4388-a2ec-fc91dab6d507)
+
 
