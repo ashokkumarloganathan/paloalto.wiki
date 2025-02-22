@@ -38,6 +38,12 @@ commit
 * DNS and NTP Servers
 * Service Routes - management traffic out to a service port,
 
+#LAB
+
+1. Configure the Paloalto VM Firewall with a Static management IP through console
+2. Configure the ethernet1/1 interface for inside access with IP 10.0.0.1/24 and allow https and ssh access on this ip and allow management access only from local subnets
+3. Configure the basic configs like hostname, DNS, NTP servers and Service Routes.
+
 
 
 
