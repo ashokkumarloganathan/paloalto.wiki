@@ -25,11 +25,17 @@ VM Firewalls:-
 
 By default it will be configured as DHCP Client on the management port, this can be changed through Console using the following commands. 
 
+***
+
 configure
+
 set deviceconfig system type static
+
 set deviceconfig system ip-address 192.168.1.1 netmask 255.255.255.0
+
 commit 
 
+***
 ## Other Initial configuration
 
 * Hostname
